@@ -1,0 +1,68 @@
+body {
+
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    margin:0;
+    padding: 20px;
+}
+
+.controls {
+    margin-bottom: 20px;
+}
+
+input[type="number"] {
+    padding: 5px;
+    width: 60px;
+    text-align: center;
+}
+
+button {
+    padding: 6px 12px;
+    background-color:rgb(0, 149, 255);
+    border: none;
+    cursor: pointer;
+    color: white;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: rgb(1, 177, 247)
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+.shape {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: white;
+}
+
+.circle {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: red;
+}
+
+.square {
+    width: 50px;
+    height: 50px;
+    background-color: orange;
+}
+
+.rectangle {
+    width: 70px;
+    height: 40px;
+    background-color: green;
+}
